@@ -1,5 +1,3 @@
-Link to container image of [zenko](https://hub.docker.com/r/zenko/zenko/).
-
 * Merge pull request [#181](https://github.com/scality/zenko/pull/181) from scality/feature/rc2-bump
 * chore: bump zenko filer to rc2
 * chore: bump backbeat to rc2
