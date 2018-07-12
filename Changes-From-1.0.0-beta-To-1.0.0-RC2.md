@@ -1,3 +1,17 @@
+Link to container image of [zenko](https://hub.docker.com/r/zenko/zenko/).
+
+* Merge pull request [#186](https://github.com/scality/zenko/pull/186) from scality/bugfix/ZENKO-710-https-proxy
+* bf: allow optional proxy certs
+* Merge pull request [#184](https://github.com/scality/zenko/pull/184) from scality/improvement/ZENKO-709-delete-cert-configuration
+* chore: delete unnecessary cert configuration var
+* Merge pull request [#183](https://github.com/scality/zenko/pull/183) from scality/bugfix/ZENKO-709-fix-azure-https-proxy
+* Merge pull request [#170](https://github.com/scality/zenko/pull/170) from scality/DOC/discourse
+* DOC: adding template to show Zenko forums in pages
+* Merge pull request [#182](https://github.com/scality/zenko/pull/182) from scality/bugfix/ZENKO-699_Fix_Lifecycle_Test
+* bugfix: azure behind an https proxy
+* bug(zenko-699): Fix Lifecycle Test
+* Merge pull request [#180](https://github.com/scality/zenko/pull/180) from scality/bugfix/ZENKO-696_Fix_E2E_CRR_Tests
+* bug(zenko-696): Fix CRR Tests
 * Merge pull request [#181](https://github.com/scality/zenko/pull/181) from scality/feature/rc2-bump
 * chore: bump zenko filer to rc2
 * chore: bump backbeat to rc2
