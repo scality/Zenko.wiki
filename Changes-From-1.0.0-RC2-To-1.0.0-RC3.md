@@ -89,6 +89,9 @@ Link to container image of [cloudserver](https://hub.docker.com/r/zenko/cloudser
 
 ## Backbeat Changelog
 Link to container image of [backbeat](https://hub.docker.com/r/zenko/backbeat/).
+* bugfix: ZENKO-818 sensitive config in debug log
+* Merge branch 'bugfix/ZENKO-812-fixesInLifecycleTagMatching' into q/8.0
+* bf: ZENKO-812 fix LifecycleTask tags matching
 * bugfix: ZENKO-808 add sub parts info azure crr
 * bugfix: ZENKO-793 GCP MPU range calculation
 * Merge branch 'improvement/ZENKO-744-renameLifecycleProducerAndConsumer' into q/8.0
