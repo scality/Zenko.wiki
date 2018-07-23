@@ -1,6 +1,7 @@
-Zenko Changelog
+# Zenko Changelog
 
-NOTES: When upgrading, be sure to clean up the old tarballs in `Zenko/charts/zenko/charts` and rebuild using `helm dependency build zenko` as there may be conflicts that occur because of the changes in [#205](https://github.com/scality/zenko/pull/205)
+## NOTES:
+When upgrading, be sure to clean up the old tarballs in `Zenko/charts/zenko/charts` and rebuild using `helm dependency build zenko` as there may be conflicts that occur because of the changes in [#205](https://github.com/scality/zenko/pull/205)
 
 * Merge pull request [#212](https://github.com/scality/zenko/pull/212) from scality/improvement/bump-nfs-rc3
 * chore: bump nfs to rc3
@@ -61,8 +62,8 @@ NOTES: When upgrading, be sure to clean up the old tarballs in `Zenko/charts/zen
 * Merge pull request [#185](https://github.com/scality/zenko/pull/185) from scality/feature/ZENKO-702_Add_MPU_to_CRR
 * feat(zenko-702) Add MPU to CRR tests
 
-Cloudserver Changelog
-Link to container image of [s3](https://hub.docker.com/r/zenko/cloudserver/).
+## Cloudserver Changelog
+Link to container image of [cloudserver](https://hub.docker.com/r/zenko/cloudserver/).
 
 * Merge branch 'improvement/ZENKO-760-no-cluster' into q/8.0
 * Merge branch 'bugfix/ZENKO-745-uniqueLocationMetricsRedisKeys' into q/8.0
@@ -84,7 +85,7 @@ Link to container image of [s3](https://hub.docker.com/r/zenko/cloudserver/).
 * bf: ZENKO 726 storage limit
 * bf: ZENKO 726 storage limit config level
 
-Backbeat Changelog
+## Backbeat Changelog
 Link to container image of [backbeat](https://hub.docker.com/r/zenko/backbeat/).
 * bugfix: ZENKO-808 add sub parts info azure crr
 * bugfix: ZENKO-793 GCP MPU range calculation
