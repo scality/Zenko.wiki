@@ -1,3 +1,7 @@
+Zenko Changelog
+
+NOTES: When upgrading, be sure to clean up the old tarballs in `Zenko/charts/zenko/charts` and rebuild using `helm dependency build zenko` as there may be conflicts that occur because of the changes in [#205](https://github.com/scality/zenko/pull/205)
+
 * Merge pull request [#212](https://github.com/scality/zenko/pull/212) from scality/improvement/bump-nfs-rc3
 * chore: bump nfs to rc3
 * Merge pull request [#189](https://github.com/scality/zenko/pull/189) from scality/improvement/ZENKO-744-renameLifecycleProducerAndConsumer
@@ -56,3 +60,46 @@
 * bugfix(zenko-723): Explicitly define when MPUs happen
 * Merge pull request [#185](https://github.com/scality/zenko/pull/185) from scality/feature/ZENKO-702_Add_MPU_to_CRR
 * feat(zenko-702) Add MPU to CRR tests
+
+Cloudserver Changelog
+Link to container image of [s3](https://hub.docker.com/r/zenko/cloudserver/).
+
+* Merge branch 'improvement/ZENKO-760-no-cluster' into q/8.0
+* Merge branch 'bugfix/ZENKO-745-uniqueLocationMetricsRedisKeys' into q/8.0
+* improvement: ZENKO-760 prepare setup to work without cluster
+* Merge branch 'improvement/ZENKO-780-configure-push-stats' into q/8.0
+* Merge branch 'w/8.0/improvement/debug-s3-logs' into tmp/octopus/q/8.0
+* bf: ZENKO-745 unique location metrics redis keys
+* rf: configure push stats in poll mode
+* bf: ZENKO 790 redis limit return
+* Merge branch 'improvement/ZENKO-749-removeS3toS3ObjectTestFrom-aws-node-sdk' into q/8.0
+* Merge branch 'development/8.0' into tmp/octopus/w/8.0/improvement/debug-s3-logs
+* Merge remote-tracking branch 'origin/improvement/debug-s3-logs' into w/8.0/improvement/debug-s3-logs
+* improvement: ZENKO-749 removed crr s3 to s3 object test from aws-node-sdk
+* bf: ZENKO-660 api proxy fixes
+* bf: ZENKO 773 failing lifecycle unit tests
+* bf: bump arsenal version changes
+* ft: improving debug of container logs
+* bf(zenko-473): Handle a unspecified storage quota correctly
+* bf: ZENKO 726 storage limit
+* bf: ZENKO 726 storage limit config level
+
+Backbeat Changelog
+Link to container image of [backbeat](https://hub.docker.com/r/zenko/backbeat/).
+* bugfix: ZENKO-808 add sub parts info azure crr
+* bugfix: ZENKO-793 GCP MPU range calculation
+* Merge branch 'improvement/ZENKO-744-renameLifecycleProducerAndConsumer' into q/8.0
+* bugfix: ZENKO-623 Use range for external backend
+* Merge branch 'bugfix/S3C-1550-zkProvisioningRaceCondition' into tmp/octopus/w/8.0/bugfix/S3C-1550-zkProvisioningRaceCondition
+* bf: S3C-1550 race condition with raft session provisioning
+* test: S3C-1550 add random delay <100ms in raft id provisioning
+* Merge remote-tracking branch 'origin/improvement/CIEnvironmentVariableForTests' into w/8.0/improvement/CIEnvironmentVariableForTests
+* test: use standard CI=true env var
+* rf: ZENKO-744 more renaming of lifecycle component strings
+* rf: ZENKO-744 update run target names in package.json
+* rf: ZENKO-744 small JSDoc update
+* rf: ZENKO-744 rename lifecycle classes
+* rf: ZENKO-744 rename lifecycle producer and consumer files
+* doc: transient CRR source
+* Merge branch 'improvement/ZENKO-647-backbeat_API_Routes_Doc' into q/8.0
+* improvement: ZENKO-647 update backbeat api doc
