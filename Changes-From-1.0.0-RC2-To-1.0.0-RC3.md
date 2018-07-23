@@ -3,6 +3,8 @@
 ## NOTES:
 When upgrading, be sure to clean up the old tarballs in `Zenko/charts/zenko/charts` and rebuild using `helm dependency build zenko` as there may be conflicts that occur because of the changes in [#205](https://github.com/scality/zenko/pull/205)
 
+Zenko download available at [Zenko-1.0.0-RC3](https://github.com/scality/Zenko/archive/1.0.0-RC3.tar.gz).
+
 * Merge pull request [#212](https://github.com/scality/zenko/pull/212) from scality/improvement/bump-nfs-rc3
 * chore: bump nfs to rc3
 * Merge pull request [#189](https://github.com/scality/zenko/pull/189) from scality/improvement/ZENKO-744-renameLifecycleProducerAndConsumer
