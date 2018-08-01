@@ -1,3 +1,18 @@
+# Zenko Changelog
+
+## NOTES:
+When upgrading, be sure to clean up the old tarballs in `Zenko/charts/zenko/charts` and rebuild using `helm dependency build zenko` as there may be conflicts that occur from charts that have been removed. See #232 #246 
+
+## Notable Fixes/Updates:
+* Race conditions that were causing installation problems because of the redis-ha chart have been fixed #246 
+* Offline configuration options #150 
+* CI stabilization and increased test coverage #245 #235 #227 #231 #228 #214 
+* Removes "localCache" redis in favor of redis-ha #232
+* More detailed install documentation #135
+
+## Merges
+Full changelog for Zenko and dependencies changes from 1.0.0-RC3 to 1.0.0-RC4 can be found [here](https://github.com/scality/Zenko/wiki/Changes-From-1.0.0-RC3-To-1.0.0-RC4).
+
 * Merge pull request [#247](https://github.com/scality/zenko/pull/247) from scality/bugfix/ZENKO-897-s3data
 * bf: revert to default storage values
 * Merge pull request [#233](https://github.com/scality/zenko/pull/233) from scality/feature/ZENKO-846/add-retry-test
@@ -62,3 +77,46 @@
 * ZENKO-822: fix env for backbeat api e2e test
 * bugfix: remove bad cloudserver dashboard stat
 * ci: update method to fetch secrets
+
+
+# Cloudserver Changelog
+Link to container image of [s3](https://hub.docker.com/r/zenko/cloudserver/).
+* chore: update arsenal commit hash
+* feat: check metadata in non-deep healthchecks
+* Merge branch 'bugfix/ZENKO-791-quota-update-on-putfail' into q/8.0
+* Merge branch 'bugfix/ZENKO-884_Honor_PUSH_STATS_in_push_mode' into q/8.0
+* bf: ZENKO-751 update arsenal package
+* bf: ZENKO 791 quota update on put fail
+* bf(ZENKO-884): Honor PUSH_STATS in push management mode
+* bf: ZENKO-835 do not replicate lifecycle actions
+* Merge branch 'feature/S3C-1602-logEndMessageInBackbeatRoutes' into tmp/octopus/w/8.0/feature/S3C-1602-logEndMessageInBackbeatRoutes
+* bf: S3C-1602 log end message in backbeat routes
+* improvement: ZENKO-762 read crr stats from Redis HA
+* improvement: ZENKO-819 use regional endpoints
+* feature: ZENKO 829 bump utapi for rc4
+* Merge branch 'feature/ZENKO-777/addLocReplicationReports' into q/8.0
+* ft: ZENKO-777 add pause/resume status reports
+
+
+# Backbeat Changelog
+Link to container image of [backbeat](https://hub.docker.com/r/zenko/backbeat/).
+* bugfix: ZENKO-818 sensitive config in debug log
+* Merge branch 'bugfix/ZENKO-812-fixesInLifecycleTagMatching' into q/8.0
+* bf: ZENKO-812 fix LifecycleTask tags matching
+* bugfix: ZENKO-808 add sub parts info azure crr
+* bugfix: ZENKO-793 GCP MPU range calculation
+* Merge branch 'improvement/ZENKO-744-renameLifecycleProducerAndConsumer' into q/8.0
+* bugfix: ZENKO-623 Use range for external backend
+* Merge branch 'bugfix/S3C-1550-zkProvisioningRaceCondition' into tmp/octopus/w/8.0/bugfix/S3C-1550-zkProvisioningRaceCondition
+* bf: S3C-1550 race condition with raft session provisioning
+* test: S3C-1550 add random delay <100ms in raft id provisioning
+* Merge remote-tracking branch 'origin/improvement/CIEnvironmentVariableForTests' into w/8.0/improvement/CIEnvironmentVariableForTests
+* test: use standard CI=true env var
+* rf: ZENKO-744 more renaming of lifecycle component strings
+* rf: ZENKO-744 update run target names in package.json
+* rf: ZENKO-744 small JSDoc update
+* rf: ZENKO-744 rename lifecycle classes
+* rf: ZENKO-744 rename lifecycle producer and consumer files
+* doc: transient CRR source
+* Merge branch 'improvement/ZENKO-647-backbeat_API_Routes_Doc' into q/8.0
+* improvement: ZENKO-647 update backbeat api doc
