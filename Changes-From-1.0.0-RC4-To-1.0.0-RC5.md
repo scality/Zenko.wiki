@@ -1,3 +1,23 @@
+* Merge branch 'feature/ZENKO-1029-prometheus-soft-anti-affinity' into q/0.9
+* Merge branch 'bugfix/ZENKO-1032_Fix_redis_ha_PodDisruptionBudget' into q/0.9
+* ZENKO-1029 feature: prometheus soft anti-affinity
+* ft: update CI values to add cloudserver replicas
+* ft: take out manager from service rotation
+* flaky-test: Azure replication
+* Add more specific label
+* ft: update CI values to add cloudserver replicas
+* ft: take out manager from service rotation
+* flaky-test: Storage Location quota
+* chore: bump mongodb chart
+* bf: mongo init failure
+* bf: update replicaset var name
+* ZENKO-1027 bugfix: redis-ha volume node affinity conflict
+* add link to ticket
+* fix test-latest target to run all node tests
+* update package.json scripts to include tag support
+* Add flaky tags
+* add support for mocha tags to Makefile
+* Add mocha-tags dependency
 * Bump Zenko chart to 1.0.0-RC5
 * Bump cloudserver and s3-data to 8.0.10-RC5
 * Bump backbeat to 8.0.8-RC5
