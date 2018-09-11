@@ -1,3 +1,4 @@
+* bump cloudserver chart version
 * bump chart versions to RC7
 * bump backbeat container image:
 * bump cloudserver container image:
