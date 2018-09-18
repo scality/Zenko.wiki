@@ -1,3 +1,4 @@
+* [backbeat]: bump image to 8.0.15
 * [backbeat]: bump image to 8.0.14
 * [cloudserver]: bump image to 8.0.16
 * [cloudserver]: bump image tag to 8.0.15
