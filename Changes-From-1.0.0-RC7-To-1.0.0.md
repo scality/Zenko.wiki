@@ -1,3 +1,5 @@
+* improvement: safer storage defaults
+* improvement: give context to storage values
 * [cloudserver] bump image version
 * [backbeat] bump image version
 * [redis-ha]: remove memory/cpu limits for redis
