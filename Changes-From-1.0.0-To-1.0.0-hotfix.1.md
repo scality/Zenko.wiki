@@ -1,3 +1,5 @@
+* improvement: add pods with debug tools
+* improvement: add retry on failure cron
 * [zenko]: bump hotfix version
 * improvement: add retry cronjob
 * [backbeat]: bump image tag to 8.0.18
