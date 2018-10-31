@@ -1,3 +1,5 @@
+* ci: enable maintenance and debug in ci
+* bf: fix s3utils templating
 * cloudserver: bump image
 * improvement: setting stage for documentation and william edits
 * Merge branch 'development/1.0' into improvement/doc-ZENKO-1206-5
