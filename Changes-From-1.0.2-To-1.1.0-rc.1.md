@@ -1,3 +1,4 @@
+# Zenko
 * improvement: bump backbeat
 * feat: add cosmos e2e tests
 * Merge branch 'improvement/ZENKO-1592-rc-1' into q/1.1
@@ -281,3 +282,437 @@
 * Merge branch 'feature/ZENKO-1217-tuneable-backoff-clouds' into tmp/octopus/w/1.1/feature/ZENKO-1217-tuneable-backoff-clouds
 * Merge branch 'improvement/ZENKO-1193-pdb-info' into tmp/octopus/w/1.1/improvement/ZENKO-1193-pdb-info
 * ft: fall back to logs on error
+
+# Cloudserver
+* bugfix: ZENKO-1583 Azure err code, add log detail
+* bugfix: ZENKO-1583 Add if-unmodified-since check
+* ft: ZENKO-1661 rename ingestion status report var
+* ft: ZENKO-1661 add ingestion data to reporthandler
+* Merge branch 'w/8.0/feature/S3C-2035/tls-files-loading' into tmp/octopus/w/8.1/feature/S3C-2035/tls-files-loading
+* Merge branch 'feature/S3C-2035/tls-files-loading' into tmp/octopus/w/8.0/feature/S3C-2035/tls-files-loading
+* Merge branch 'bugfix/ZENKO-1610/disable-non-current-version-in-api' into q/8.1
+* bugfix: ZENKO-1610 Non-current version transition
+* Merge branch 'feature/ZENKO-1585-replication-group-id' into q/8.1
+* feature: ZENKO-1529 Add managed transition report
+* bf: ZENKO 1598 bb routes regression
+* feature: S3C-2035: KMIP, TLS files from env
+* feature: ZENKO-1585 configure replication group id
+* Merge branch 'bugfix/ZENKO-1568-lc-update-crash' into q/8.1
+* Merge branch 'feature/ZENKO-1420-returnLocationFromMultipleBackendPutObject' into q/8.1
+* bf: ZENKO 1402 location constraint update event
+* feature: ZENKO-1420 return locations from backbeat PUT routes
+* Merge remote-tracking branch 'origin/w/8.0/feature/S3C-2032/update-arsenal-deps' into w/8.1/feature/S3C-2032/update-arsenal-deps
+* Merge remote-tracking branch 'origin/feature/S3C-2032/update-arsenal-deps' into w/8.0/feature/S3C-2032/update-arsenal-deps
+* feature: S3C-2032: update arsenal dep
+* feature: ZENKO-1570 enable versioning for ingestion
+* Merge branch 'w/8.0/bugfix/S3C-1396-website-redirect-header-response' into tmp/octopus/w/8.1/bugfix/S3C-1396-website-redirect-header-response
+* Merge remote-tracking branch 'origin/w/7.5/bugfix/S3C-1396-website-redirect-header-response' into w/8.0/bugfix/S3C-1396-website-redirect-header-response
+* Merge branch 'bugfix/S3C-1396-website-redirect-header-response' into tmp/octopus/w/7.5/bugfix/S3C-1396-website-redirect-header-response
+* bugfix: WebsiteRedirectLocation header response
+* Merge remote-tracking branch 'origin/w/8.0/bugfix/S3C-2002-restricted-admin-access' into w/8.1/bugfix/S3C-2002-restricted-admin-access
+* Merge remote-tracking branch 'origin/w/7.5/bugfix/S3C-2002-restricted-admin-access' into w/8.0/bugfix/S3C-2002-restricted-admin-access
+* Merge remote-tracking branch 'origin/w/7.4/bugfix/S3C-2002-restricted-admin-access' into w/7.5/bugfix/S3C-2002-restricted-admin-access
+* bugfix: restrict metadata proxy routes to policy
+* Merge branch 'w/8.0/feature/S3C-1969/kmip-cloudserver-integration' into tmp/octopus/w/8.1/feature/S3C-1969/kmip-cloudserver-integration
+* Merge branch 'feature/S3C-1969/kmip-cloudserver-integration' into tmp/octopus/w/8.0/feature/S3C-1969/kmip-cloudserver-integration
+* feature: S3C-1969: KMIP Cloudserver Integration
+* Merge branch 'feature/ZENKO-1402-move-data-wrapper' into q/8.1
+* bf(ZENKO-1511): Update Ceph CI Image
+* Merge remote-tracking branch 'origin/w/8.0/improvement/S3C-2005-updateVaultClient' into w/8.1/improvement/S3C-2005-updateVaultClient
+* Merge remote-tracking branch 'origin/improvement/S3C-2005-updateVaultClient' into w/8.0/improvement/S3C-2005-updateVaultClient
+* improvement:S3C-1561- update vaultclient version
+* [chore] update arsenal
+* ft: ZENKO 1402 move data wrapper to arsenal
+* Spawn file operations syncronously
+* Bump test pod memory limits
+* merge
+* feat(ZENKO-1508): Add Ceph Orbit support
+* feat(ZENKO-1508): Add Ceph Orbit support
+* ci: update mongo to 3.6.8
+* Merge branch 'w/8.1/bugfix/ZENKO-1460-maven-fix' into tmp/octopus/q/8.1
+* Merge branch 'w/7.5/bugfix/ZENKO-1460-maven-fix' into tmp/octopus/w/8.0/bugfix/ZENKO-1460-maven-fix
+* Merge branch 'w/8.0/bugfix/ZENKO-1460-maven-fix' into tmp/octopus/w/8.1/bugfix/ZENKO-1460-maven-fix
+* bugfix: ZENKO-1460 maven fix for ci upgrade
+* [chore] increase test aggressor mem
+* update Arsenal version
+* ft: ZENKO 1402 move data backends to arsenal
+* Merge branch 'bugfix/ZENKO-1453-ci-proxyvars' into tmp/octopus/w/8.1/bugfix/ZENKO-1453-ci-proxyvars
+* bugfix: ZENKO-1452 avoid proxy conflicts in ci
+* bugfix: S3C-1922_Remove_scality/s3server_refs
+* feature: ZENKO-1466 convert md search doc to rst
+* improvement: ZENKO-1465 avoid overlogging
+* Disable failing (or possibly flaky) tests ZENKO-1445
+* Buffer.byteLength doesn't accept null or undefined
+* Move to new docker image based on node:8-alpine
+* Merge branch 'bugfix/ZENKO-1435-pathstyle-https' into q/8.1
+* bugfix: ZENKO-1435 use CI_CEPH has test flag
+* bugfix: ZENKO-1435 remove coverage commands
+* Merge branch 'w/8.0/bugfix/S3C-1933-remove-pod-ttl' into tmp/octopus/w/8.1/bugfix/S3C-1933-remove-pod-ttl
+* Merge branch 'bugfix/S3C-1933-remove-pod-ttl' into tmp/octopus/w/8.0/bugfix/S3C-1933-remove-pod-ttl
+* ci: S3C-1933 remove active deadline on ci workers
+* bugfix(pfsd): add noCache and noSync options
+* Merge remote-tracking branch 'origin/bugfix/ZENKO-1369-no-cache-option' into w/8.1/bugfix/ZENKO-1369-no-cache-option
+* bugfix(s3-data): add noCache option
+* improvement: ZENKO-1421 ignore new rules for now
+* improvement: ZENKO-1421 update eslint modules
+* feat: add nfs-mount-v1 support
+* feature: ZENKO-1399 Update Arsenal dependency
+* Merge branch 'w/8.1/feature/S3C-1903-public-read' into tmp/octopus/q/8.1
+* Merge branch 'improvement/ZENKO-1362-bump-arsenal' into q/8.1
+* Merge branch 'w/8.0/feature/S3C-1903-public-read' into tmp/octopus/w/8.1/feature/S3C-1903-public-read
+* Merge remote-tracking branch 'origin/feature/S3C-1903-public-read' into w/8.0/feature/S3C-1903-public-read
+* ZENKO-1343: include md-ingestion as valid bb acc  - move list of service accounts to constants.js
+* feature: S3C-1903 allow public reads on buckets
+* chore: bump arsenal
+* feature: ZENKO-1388 Versioning for MD updates
+* Merge branch 'feature/ZENKO-1317/aws-lifecycle-compat' into q/8.1
+* Merge remote-tracking branch 'origin/w/8.0/bugfix/ZENKO-1337-escape-char' into w/8.1/bugfix/ZENKO-1337-escape-char
+* Merge branch 'bugfix/ZENKO-1337-escape-char' into tmp/octopus/w/8.0/bugfix/ZENKO-1337-escape-char
+* ci: missing escape characters
+* feature: ZENKO-1317 AWS lifecycle compat
+* Merge branch 'bugfix/ZENKO-1365-orbit-ring-s3-https' into tmp/octopus/w/8.1/bugfix/ZENKO-1365-orbit-ring-s3-https
+* feature: ZENKO-733 Lifecycle non-versioned buckets
+* Merge branch 'feature/ZENKO-557-gcCloudLocations' into q/8.1
+* Merge branch 'bugfix/ZENKO-1290-Add-CEPH-copy-object-support' into q/8.1
+* feature: ZENKO-732 Lifecycle transition policies
+* ZENKO-557 pass 'deleteVersion' param to backend
+* bugfix(ZENKO-1290): Add CEPH copy object support
+* Merge branch 'feature/ZENKO-1351-pfs-client-delete' into q/8.1
+* feat(PfsClient): add delete functionality
+* feature: ZENKO-1359 add ingestion capability
+* Make CI env var force path style buckets
+* Merge branch 'w/8.0/bugfix/S3C-1843-fix-npm-dependency-vuln' into tmp/octopus/w/8.1/bugfix/S3C-1843-fix-npm-dependency-vuln
+* Merge branch 'feature/ZENKO-717' into q/8.1
+* ft: ZENKO-717: replicationBackends constant moved to Arsenal
+* Merge branch 'improvement/update-python-dependencies' into tmp/octopus/w/8.1/improvement/update-python-dependencies
+* ZENKO-833: include ingestion option for bucket creation
+* Merge remote-tracking branch 'origin/w/8.0/feature/S3C-1807-MD-admin-routes' into w/8.1/feature/S3C-1807-MD-admin-routes
+* feat(ZENKO-1270): pfs external backend
+* feat(ZENKO-1270): pfs daemon
+* Merge branch 'w/8.1/bugfix/ZENKO-1311-ci-fixes' into tmp/octopus/q/8.1
+* improvement: push to latest tag
+* Merge remote-tracking branch 'origin/w/8.0/bugfix/ZENKO-1311-ci-fixes' into w/8.1/bugfix/ZENKO-1311-ci-fixes
+* Merge branch 'feature/ZENKO-1044-Ceph-backend-tests' into q/8.1
+* feat(ZENKO-1044): Add ceph backend tests
+* improvement: use Arsenal BucketClientInterface
+* cleanup: Remove duplicated code   Bucketclient and bucketfile seem to be identical to Arsenal.   We need to keep a dependency on bucket client lib for avoiding   circular dependency.
+* Merge branches 'w/8.1/bugfix/S3C-1752-legacy-mpu' and 'q/1618/8.0/bugfix/S3C-1752-legacy-mpu' into tmp/octopus/q/8.1
+* Merge branch 'w/8.0/bugfix/S3C-1752-legacy-mpu' into tmp/octopus/w/8.1/bugfix/S3C-1752-legacy-mpu
+* Merge branch 'w/8.0/improvement/simplify-ci-unit-test' into tmp/octopus/w/8.1/improvement/simplify-ci-unit-test
+* Merge remote-tracking branch 'origin/improvement/ZENKO-1291-extBackends-keepAlive' into w/8.1/improvement/ZENKO-1291-extBackends-keepAlive
+* Merge branch 'improvement/ZENKO-1281-logGCPRequestIds' into tmp/octopus/w/8.1/improvement/ZENKO-1281-logGCPRequestIds
+* Merge branch 'feature/ua-tagging' into tmp/octopus/w/8.1/feature/ua-tagging
+* Merge branches 'w/8.1/improvement/ZENKO-1281-logRequestIds' and 'q/1599/8.0/improvement/ZENKO-1281-logRequestIds' into tmp/octopus/q/8.1
+* Merge branch 'improvement/ZENKO-1281-logRequestIds' into tmp/octopus/w/8.1/improvement/ZENKO-1281-logRequestIds
+* Merge branch 'bugfix/ZENKO-1274-fixLogProperty' into q/8.1
+* Merge branch 'w/8.0/improvement/S3C-1745-bucket-deletion' into tmp/octopus/w/8.1/improvement/S3C-1745-bucket-deletion
+* Merge branch 'bugfix/wait-for-local-port-fix' into tmp/octopus/w/8.1/bugfix/wait-for-local-port-fix
+* ft: ZENKO 390 aws user-agent tagging
+* ft: ZENKO 1042 azure user-agent tagging"
+* bf: ZENKO-1274 fix log property name
+* bugfix: ZENKO-1269 fix undefined callback
+* Merge branch 'w/8.0/feature/S3C-1499-apiv2' into tmp/octopus/w/8.1/feature/S3C-1499-apiv2
+* bugfix: ZENKO-697 Add abort MPU in route backbeat
+* ft: ZENKO-714: management agent client in S3.
+* ft: ZENKO-714: export applyAndSaveOverlay
+* ft: ZENKO-713: save and patch role
+* ft: ZENKO-713: fix msg format
+* ft: ZENKO-713: fix management process shutdown
+* Merge branch 'feature/ZENKO-1186/stalledSanityCheck' into tmp/octopus/w/8.1/feature/ZENKO-1186/stalledSanityCheck
+* Merge branch 'improvement/arsenalUpdate' into tmp/octopus/w/8.1/improvement/arsenalUpdate
+* Merge branch 'bugfix/ZENKO-1146-localReadUntilReplicatedToPreferredRead' into tmp/octopus/w/8.1/bugfix/ZENKO-1146-localReadUntilReplicatedToPreferredRead
+* Merge branch 'bugfix/ZENKO-1124-bump-arsenal-version' into tmp/octopus/w/8.1/bugfix/ZENKO-1124-bump-arsenal-version
+* Merge remote-tracking branch 'origin/bugfix/ZENKO-1112/log' into w/8.1/bugfix/ZENKO-1112/log
+* Merge branch 'bugfix/ZENKO-1113-gcp-del-204' into tmp/octopus/w/8.1/bugfix/ZENKO-1113-gcp-del-204
+* Merge remote-tracking branch 'origin/bugfix/ZENKO-1123/report' into w/8.1/bugfix/ZENKO-1123/report
+* Merge branch 'feature/ZENKO-1108/set-region-for-AWS-locations' into tmp/octopus/w/8.1/feature/ZENKO-1108/set-region-for-AWS-locations
+* Merge branch 'bugfix/ZENKO-1091-redirect-payload' into tmp/octopus/w/8.1/bugfix/ZENKO-1091-redirect-payload
+* Merge branch 'improvement/ZENKO-1100-invalid-loc-metric' into tmp/octopus/w/8.1/improvement/ZENKO-1100-invalid-loc-metric
+* ft: ZENKO-713: management agent websocket server
+* ft: ZENKO-713: metadata.setup in initManagement.
+* ft: ZENKO-713: overlay event listener
+* ft: ZENKO-713: management agent message type definition.
+* ft: ZENKO-713: fix management::SaveconfigurationVersion error handling
+* ft: ZENKO-713: add callback to initManagement
+* ft: ZENKO-713: log msg improvement
+* ft: ZENKO-712: linter errors.
+* Merge branch 'bugfix/ZENKO-1024/addPendingFieldReportHandler' into tmp/octopus/w/8.1/bugfix/ZENKO-1024/addPendingFieldReportHandler
+* Merge branches 'w/8.1/bugfix/ZENKO-1051_Add_sentinel_support_to_redis_config' and 'q/1500/8.0/bugfix/ZENKO-1051_Add_sentinel_support_to_redis_config' into tmp/octopus/q/8.1
+* Merge branch 'bugfix/ZENKO-1051_Add_sentinel_support_to_redis_config' into tmp/octopus/w/8.1/bugfix/ZENKO-1051_Add_sentinel_support_to_redis_config
+* Merge branches 'w/8.1/bugfix/ZENKO-1013/useBackbeatApiMetrics' and 'q/1490/8.0/bugfix/ZENKO-1013/useBackbeatApiMetrics' into tmp/octopus/q/8.1
+* Merge branch 'bugfix/ZENKO-1013/useBackbeatApiMetrics' into tmp/octopus/w/8.1/bugfix/ZENKO-1013/useBackbeatApiMetrics
+* Merge branch 'bugfix/ZENKO-876-flaky-mpu-test' into tmp/octopus/w/8.1/bugfix/ZENKO-876-flaky-mpu-test
+* Merge branch 'w/8.0/bugfix/ZENKO-945-arsenal-fix-in-s3' into tmp/octopus/w/8.1/bugfix/ZENKO-945-arsenal-fix-in-s3
+* Merge branch 'w/8.0/bugfix/ZENKO-1018/use-disabled-status' into tmp/octopus/w/8.1/bugfix/ZENKO-1018/use-disabled-status
+* Merge branches 'w/8.1/feature/ZENKO-925-increaseMetricsExpiry' and 'q/1475/8.0/feature/ZENKO-925-increaseMetricsExpiry' into tmp/octopus/q/8.1
+* Merge branch 'feature/ZENKO-925-increaseMetricsExpiry' into tmp/octopus/w/8.1/feature/ZENKO-925-increaseMetricsExpiry
+* Merge branch 'feature/ZNC-22-developer-docs' into tmp/octopus/w/8.1/feature/ZNC-22-developer-docs
+* Merge branches 'w/8.1/bugfix/ZENKO-903/getBucketListOnReport' and 'q/1473/8.0/bugfix/ZENKO-903/getBucketListOnReport' into tmp/octopus/q/8.1
+* Merge branch 'bugfix/ZENKO-903/getBucketListOnReport' into tmp/octopus/w/8.1/bugfix/ZENKO-903/getBucketListOnReport
+* Merge branches 'w/8.1/bugfix/ZENKO-916-doNotReplicateACLChange' and 'q/1465/8.0/bugfix/ZENKO-916-doNotReplicateACLChange' into tmp/octopus/q/8.1
+* Merge branch 'bugfix/ZENKO-922/addRedisDisconnect' into tmp/octopus/w/8.1/bugfix/ZENKO-922/addRedisDisconnect
+* Merge branch 'bugfix/ZENKO-916-doNotReplicateACLChange' into tmp/octopus/w/8.1/bugfix/ZENKO-916-doNotReplicateACLChange
+* Merge branch 'w/8.0/bugfix/S3C-1586/listing_while_upgrade' into tmp/octopus/w/8.1/bugfix/S3C-1586/listing_while_upgrade
+* Merge branch 'feature/ZENKO-785-metadata-healthcheck' into tmp/octopus/w/8.1/feature/ZENKO-785-metadata-healthcheck
+* Merge branches 'w/8.1/bugfix/ZENKO-791-quota-update-on-putfail' and 'q/1448/8.0/bugfix/ZENKO-791-quota-update-on-putfail' into tmp/octopus/q/8.1
+* Merge branch 'bugfix/ZENKO-791-quota-update-on-putfail' into tmp/octopus/w/8.1/bugfix/ZENKO-791-quota-update-on-putfail
+* Merge branches 'w/8.1/bugfix/ZENKO-884_Honor_PUSH_STATS_in_push_mode' and 'q/1452/8.0/bugfix/ZENKO-884_Honor_PUSH_STATS_in_push_mode' into tmp/octopus/q/8.1
+* Merge branch 'bugfix/ZENKO-751-maxObjectKeyLimitVersionBump' into tmp/octopus/w/8.1/bugfix/ZENKO-751-maxObjectKeyLimitVersionBump
+* Merge branch 'bugfix/ZENKO-884_Honor_PUSH_STATS_in_push_mode' into tmp/octopus/w/8.1/bugfix/ZENKO-884_Honor_PUSH_STATS_in_push_mode
+* Merge branch 'bugfix/ZENKO-835-lifecycleShouldNotReplicateDeleteMarkers' into tmp/octopus/w/8.1/bugfix/ZENKO-835-lifecycleShouldNotReplicateDeleteMarkers
+* Merge branch 'w/8.0/feature/S3C-1602-logEndMessageInBackbeatRoutes' into tmp/octopus/w/8.1/feature/S3C-1602-logEndMessageInBackbeatRoutes
+* Merge branch 'improvement/ZENKO-762-redis-ha-metrics' into tmp/octopus/w/8.1/improvement/ZENKO-762-redis-ha-metrics
+* Merge branch 'improvement/ZENKO-819-regional-endpoints' into tmp/octopus/w/8.1/improvement/ZENKO-819-regional-endpoints
+* Merge branch 'feature/ZENKO-829-update-utapi-version' into tmp/octopus/w/8.1/feature/ZENKO-829-update-utapi-version
+* Merge branch 'q/1393/8.0/feature/ZENKO-777/addLocReplicationReports' into tmp/octopus/q/8.1
+* Merge branch 'feature/ZENKO-712-management-agent' into q/8.1
+* ft: ZENKO-712: remove unused configuration item.
+* ft: ZENKO-712: new process to handle management.
+* ft: ZENKO-712: management push stat, add an error handling
+* ft: ZENKO-712: handle net error event for management.
+* Merge branches 'w/8.1/improvement/ZENKO-760-no-cluster' and 'q/1404/8.0/improvement/ZENKO-760-no-cluster' into tmp/octopus/q/8.1
+* Merge branch 'improvement/ZENKO-760-no-cluster' into tmp/octopus/w/8.1/improvement/ZENKO-760-no-cluster
+* Merge branches 'w/8.1/bugfix/ZENKO-745-uniqueLocationMetricsRedisKeys' and 'q/1413/8.0/bugfix/ZENKO-745-uniqueLocationMetricsRedisKeys' into tmp/octopus/q/8.1
+* Merge branch 'bugfix/ZENKO-745-uniqueLocationMetricsRedisKeys' into tmp/octopus/w/8.1/bugfix/ZENKO-745-uniqueLocationMetricsRedisKeys
+* Merge branches 'w/8.1/improvement/ZENKO-780-configure-push-stats' and 'q/1407/8.0/improvement/ZENKO-780-configure-push-stats' into tmp/octopus/q/8.1
+* Merge branch 'improvement/ZENKO-780-configure-push-stats' into tmp/octopus/w/8.1/improvement/ZENKO-780-configure-push-stats
+* Merge branch 'q/1374/8.0/improvement/debug-s3-logs' into tmp/octopus/q/8.1
+* bumping cloudserver version to 8.1
+
+# Backbeat
+* Merge branch 'bugfix/ZENKO-1629-ingestionRepInfoMDUpdates' into q/8.1
+* bf: ZENKO-1629 ingestion repInfo md only updates
+* Merge branch 'bugfix/ZENKO-1688-0byteIngestionLocationMD' into q/8.1
+* Merge branch 'bugfix/ZENKO-1587-fixIngestionPendingMetrics' into q/8.1
+* bf: ZENKO-1688 set location info for 0byte objs
+* Merge branch 'bugfix/ZENKO-1583/add-header-check' into q/8.1
+* bf: ZENKO-1587 fix ingestion pending metrics
+* bugfix: ZENKO-1583 Add if-unmodified-since check
+* Merge branch 'improvement/ZENKO-1586-moveIngestionBucketFilters' into q/8.1
+* rf: ZENKO-1586 filter ingestion bucket entries
+* Merge remote-tracking branch 'origin/bugfix/ZENKO-1684-doNotWaitGCMessageDelivery' into w/8.1/bugfix/ZENKO-1684-doNotWaitGCMessageDelivery
+* bugfix: ZENKO-1684 do not wait for GC message delivery
+* Merge branch 'improvement/ZENKO-1678-removeMultipleMongoQueueProcessors' into q/8.1
+* Merge branch 'bugfix/ZENKO-1683-newIngestionLocationPauseState' into q/8.1
+* bf: ZNEKO-1683 ingestion location pause state fix
+* bf: ZENKO-1679 ingestion populator crashes for nfs
+* rf: ZENKO-1678 single mongo queue processor
+* Merge branch 'bugfix/ZENKO-1583/add-last-modified-for-versions' into q/8.1
+* bugfix: ZENKO-1583 Check LastModified for versions
+* ft: ZENKO-1661 add ingestion all metric route
+* Merge branch 'bugfix/ZENKO-1583/do-not-garbage-collect-modified-objects' into q/8.1
+* bugfix: ZENKO-1583 Non-versioned cloud transition
+* Merge branch 'feature/ZENKO-1448-ingestionLocationCleanup' into q/8.1
+* Merge branch 'feature/ZENKO-1441-editableIngestionLocations' into q/8.1
+* ft: ZENKO-1448 cleanup ingestion state on removal
+* ft: ZENKO-1448 update ingestion close process
+* Merge branch 'feature/ZENKO-1585-replication-group-id' into q/8.1
+* Merge branch 'bugfix/ZENKO-1605-fixNullVersionObjMDFetches' into q/8.1
+* Merge branch 'feature/ZENKO-1283-ingestionPauseResume' into q/8.1
+* rf: ZENKO-1605 remove unused md route
+* bf: ZENKO-1605 object md fetch fix
+* feature: ZENKO-1585 configure replication group id
+* ft: ZENKO-1441 allow updating ingestion locations
+* Merge branch 'bugfix/ZENKO-1601-doNotSkipDuplicatesInRSP' into q/8.1
+* bugfix: ZENKO-1601 fix replication status processor skipping entries
+* ft: ZENKO-1283 ingestion pause resume tests
+* ft: ZENKO-1283 update pause/resume readme
+* ft: ZENKO-1283 add ingestion pause/resume
+* rf: ZENKO-1608 error handling ingestion populator
+* Merge branch 'feature/ZENKO-1566-addIngestionMetrics' into q/8.1
+* Merge branch 'improvement/ZENKO-1566-adjustMetricsConsumer' into q/8.1
+* Merge branch 'bugfix/ZENKO-1593-objectMonitorMetricFix' into tmp/octopus/w/8.1/bugfix/ZENKO-1593-objectMonitorMetricFix
+* bf: ZENKO-1593 queue object pending metric
+* ft: ZENKO-1566 ingestion metrics producer/consumer
+* rf: ZENKO-1566 adjust metrics consumer
+* doc: ZENKO-1566 add ingestion metric routes
+* ft: ZENKO-1566 add ingestion metric routes
+* Merge branch 'bugfix/ZENKO-1560-ingestionLocationFixAPI' into q/8.1
+* bugfix: ZENKO-1591 missing `getKey` function for `getLogInfo`
+* bf: ZENKO-1560 update api ingestion sites + tests
+* bugfix: ZENKO-1582 skip update if new location == old location
+* Merge branch 'bugfix/ZENKO-1582-checkETagBeforeMetadataUpdate' into q/8.1
+* feature: ZENKO-1387 filter transition entries
+* bugfix: ZENKO-1582 check ETag before updating md on transition
+* feature: ZENKO-1520 transition policies metrics
+* feature: ZENKO-1420 update bucket processor as data mover client
+* feature: ZENKO-1420 data mover service
+* Merge branch 'feature/ZENKO-734-updateLifecycleObjectProcessorForTransitions' into q/8.1
+* rf: ZENKO-1566 api route parser map datapoint keys
+* Merge branch 'improvement/ZENKO-1283-addIngestionConstantsFile' into q/8.1
+* Merge branch 'bugfix/ZENKO-1560-ingestionLocationsConfig' into q/8.1
+* ft: ZENKO-1560 add unit tests patchConfiguration
+* bf: ZENKO-1560 get ingestion locations in initMgmt
+* rf: ZENKO-1283 add ingestion constants file
+* feature: ZENKO-734 lifecycle object processor for transitions
+* ZENKO-1377: tests for ingestionReader - make sure we can ingest objects with null version id and   real version id - read objects with tags
+* Merge branch 'feature/ZENKO-1377-ingestion-reader-backbeat-test-consumer' into q/8.1
+* ZENKO-1558: fix ingestionReader crash when empty snapshot listing
+* ZENKO-1377: additional tests for ingestionReader - validate tests through kafka
+* Merge branch 'feature/ZENKO-1531-updateIngestionReplicationInfo' into q/8.1
+* ZENKO-1377: move MetadataMock backend to backbeat repo - This will allow for easier changes for the backbeat ingestion   tests, as the mock is not used elsewhere - E2E tests will be using an existing RING instead of a mock   metadata backend
+* ft: ZENKO-1531 add replication info from Zenko
+* Merge branch 'bugfix/ZENKO-1553/check-during-deletion-of-lifecycle-config' into q/8.0
+* Merge branches 'w/8.1/bugfix/ZENKO-1553/check-during-deletion-of-lifecycle-config' and 'q/630/8.0/bugfix/ZENKO-1553/check-during-deletion-of-lifecycle-config' into tmp/octopus/q/8.1
+* Merge branch 'bugfix/ZENKO-1553/check-during-deletion-of-lifecycle-config' into tmp/octopus/w/8.1/bugfix/ZENKO-1553/check-during-deletion-of-lifecycle-config
+* bugfix: ZENKO-1553 Add check for config deletion
+* Merge branch 'feature/ZENKO-1529/add-transition-to-lifecycle-manager' into q/8.1
+* feature: ZENKO-1529 Add transition to manager
+* Merge branch 'feature/ZENKO-1531-resetIngestionReplicationInfo' into q/8.1
+* Merge branch 'bugfix/ZENKO-1424-bucketInitialCseq' into q/8.1
+* bf: ZENKO-1424 bucket cseq snapshot
+* Merge remote-tracking branch 'origin/bugfix/ZENKO-1522-copyObjectMPUAndCRRMisbehavior' into w/8.1/bugfix/ZENKO-1522-copyObjectMPUAndCRRMisbehavior
+* ft: ZENKO-1531 on ingest, reset crr and acl info
+* ft: ZENKO-1452 support pagination of version list
+* bugfix: ZENKO-1522 fix CRR on copied MPU object
+* ft: ZENKO-1452 use s3 api for ingestion snapshot
+* ZENKO-1377: tests for IngestionReader  - functional tests for IngestionReader class  - fix BackbeatClient tests to use Arsenal metadata mock
+* rf: ZENKO-1531 mongo processor use public methods
+* refactor: ZENKO-734 remove destEntry from MultipleBackendTask
+* ft: move ft_tests to kube worker
+* rf: ZENKO-1523 rename docker env: s3_host, s3_port
+* Merge branch 'bugfix/ZENKO-1464-mdLogStreamSyncLoop' into q/8.1
+* bf: ZENKO-1464 ingestion log stream sync loop fix
+* Merge branch 'feature/ZENKO-1420-crrAgnosticCanary' into q/8.1
+* cleanup: ZENKO-1420 CRR-agnostic canary in BackbeatConsumer
+* Update docs/oob-s3-ring.md
+* improvement: ZENKO-203 update image
+* feature: ZENKO-203 update links from readme
+* feature: ZENKO-203 oob from ring design document
+* Merge remote-tracking branch 'origin/bugfix/ZENKO-1386-bumpNodeRdkafkaVersion' into w/8.1/bugfix/ZENKO-1386-bumpNodeRdkafkaVersion
+* bugfix: ZENKO-1386 bump node-rdkafka version to 2.5.1
+* Merge branch 'feature/ZENKO-1420-bucketProcessorSingleProducer' into q/8.1
+* Merge branch 'bugfix/ZENKO-1470/attempt-to-abort-mpu-on-failure' into q/8.1
+* refactor: ZENKO-1420 only one producer in bucket processor
+* bugfix: ZENKO-1470 Attempt to abort MPU on failure
+* Merge branch 'feature/ZENKO-1420-moreGenericPutMetadataProxyAPI' into q/8.1
+* cleanup: ZENKO-1420 more generic BackbeatMetadataProxy.putMetadata()
+* Merge branch 'feature/ZENKO-1420-selectProduceTopicPerMessage' into q/8.1
+* Merge branch 'feature/ZENKO-1420-removePOCTransitionPoliciesCode' into q/8.1
+* cleanup: ZENKO-1420 remove transition policies legacy code
+* Merge branch 'feature/ZENKO-1420-actionQueueEntryHelper' into q/8.1
+* ZENKO-1451: use arsenal metadatamock for backbeat tests
+* refactor: ZENKO-1420 remove ObjectQueueEntry.getUserMetadata()
+* feature: ZENKO-1420 topic per message in BackbeatProducer
+* Merge branch 'bugfix/ZENKO-1414-lifecycleReplicationAccountCrash' into q/8.1
+* ft: ZENKO-1420 ActionQueueEntry model for background jobs
+* Merge branch 'bugfix/ZENKO-1447-limitParamGetRaftLog' into q/8.1
+* ZENKO-1451: fix QueueEntry tests to use newer version of Arsenal
+* bf: ZENKO-1447 use getRaftLog Limit param
+* Merge branch 'feature/ZENKO-1342-removeIngestionProvisionDispatcher' into q/8.1
+* ft: ZENKO-1342 rm ingestion provision dispatcher
+* rf: ZENKO-1342 cleanup IngestionPopulator
+* Merge remote-tracking branch 'origin/w/8.0/bugfix/ZENKO-1430/initiate-mpu-does-not-use-backoff' into w/8.1/bugfix/ZENKO-1430/initiate-mpu-does-not-use-backoff
+* Merge remote-tracking branch 'origin/bugfix/ZENKO-1430/initiate-mpu-does-not-use-backoff' into w/8.0/bugfix/ZENKO-1430/initiate-mpu-does-not-use-backoff
+* bugfix: ZENKO-1430 Pass correct arguments
+* bf: ZENKO-1419 ingestion use transform stream
+* Merge branch 'bugfix/ZENKO-1428-removeBucketFilter' into q/8.1
+* bf: ZENKO-1428 remove mongoProcessor bucket filter
+* improvement: ZENKO-1421 ignore new rules
+* improvement: ZENKO-1421 update eslint packages
+* Merge branch 'bugfix/ZENKO-1418-Dockerfile2' into tmp/octopus/w/8.1/bugfix/ZENKO-1418-Dockerfile2
+* bugfix: ZENKO-1418 update Dockerfile
+* Merge branch 'bugfix/ZENKO-1418-Dockerfile' into tmp/octopus/w/8.1/bugfix/ZENKO-1418-Dockerfile
+* bugfix: ZENKO-1418 update Dockerfile
+* ZENKO-1414 avoid replication service account in lifecycle
+* ft: ZENKO-1346 update ingestion object metadata
+* feature: ZENKO-1343 add owner info to object attributes
+* ft: ZENKO-1343 update ingestion owner metadata
+* rf: ZENKO-1343 ingestion processor helper methods
+* Merge branch 'feature/ZENKO-1343-useIngestionServiceAccount' into q/8.1
+* ft: ZENKO-1343 use ingestion service account
+* Merge branch 'bugfix/ZENKO-1398-ignoreBucketEntriesIngestionPopulator' into q/8.1
+* ZENKO-1391: bucket filter using wrong name to match
+* bf: ZENKO-1378 fix zk path in Reader, rf configs
+* bf: ZENKO-1398 ignore ingestion bucket put entries
+* Merge branch 'bugfix/ZENKO-1391-raftLog-error-416' into q/8.1
+* Merge branch 'bugfix/ZENKO-1374-fixIngestionProvisioner' into q/8.1
+* ZENKO-1391: skip 404 and 416 errors when reading raft logs for ing
+* ZENKO-1391: fix bucketname format to match mongodb format
+* Merge branch 'bugfix/ZENKO-1392-backbeatClientGetObjectMetadata' into q/8.1
+* Merge branches 'w/8.0/bugfix/S3C-1904-fixFlakyTest' and 'q/559/7.4/bugfix/S3C-1904-fixFlakyTest' into tmp/octopus/q/8.0
+* Merge branches 'w/8.1/bugfix/S3C-1904-fixFlakyTest' and 'q/559/8.0/bugfix/S3C-1904-fixFlakyTest' into tmp/octopus/q/8.1
+* Merge branch 'bugfix/S3C-1904-fixFlakyTest' into q/7.4
+* Merge branch 'w/8.0/bugfix/S3C-1904-fixFlakyTest' into tmp/octopus/w/8.1/bugfix/S3C-1904-fixFlakyTest
+* bf: noop
+* Merge branch 'w/8.0/bugfix/S3C-1904-fixFlakyTest' into tmp/octopus/w/8.1/bugfix/S3C-1904-fixFlakyTest
+* Merge branch 'bugfix/S3C-1904-fixFlakyTest' into tmp/octopus/w/8.0/bugfix/S3C-1904-fixFlakyTest
+* bf: ZENKO-1392 BackbeatClient getObjectMetadata
+* Merge branch 'w/8.1/bugfix/S3C-1886-crrMetricsMissProcessedEvents' into tmp/octopus/q/8.1
+* bf: ZENKO-1385 flaky test normalize fail entries
+* Merge branch 'bugfix/ZENKO-1390-fix-logger-and-getRaftLog-res' into q/8.1
+* ft: ZENKO-1380 source credentials for ingestion
+* ZENKO-1390: fix ingestionProducer.getRaftLog bugs a. 'this.logger' is undefined b. 'info' in response from getRaftLog was formatted incorrectly
+* Merge branch 'w/8.0/bugfix/S3C-1886-crrMetricsMissProcessedEvents' into tmp/octopus/w/8.1/bugfix/S3C-1886-crrMetricsMissProcessedEvents
+* Merge remote-tracking branch 'origin/bugfix/S3C-1886-crrMetricsMissProcessedEvents' into w/8.0/bugfix/S3C-1886-crrMetricsMissProcessedEvents
+* bf: S3C-1886 fix "processing" metrics retention
+* feature: ZENKO-1376 tests for bbClient ingestion methods
+* post-review changes
+* feature: ZENKO-1382 Lifecycle Auth
+* bf: ZENKO-1374 ingestion provisioner cb fix
+* feature: ZENKO-733 Lifecycle transition ft tests
+* Merge branch 'bugfix/ZENKO-1373-ingestionPopulatorZkPath' into q/8.1
+* bf: ZENKO-1373 create necessary zk paths ingestion
+* bf: ZENKO-1374 do not escalate error provisioning
+* Merge branch 'feature/ZENKO-557-gcCloudLocations' into q/8.1
+* bf: ZENKO-1373 fix zkClient in Ingestion Extension
+* bf: ZENKO-1373 fix ingestion zk provision path
+* ZENKO-1235: remove unused var, update log
+* Merge branch 'feature/ZENKO-1235-logreader-bucket-filter' into q/8.1
+* ZENKO-1235: logreader to filter by bucket
+* feature: ZENKO-733 Lifecycle transitions policies
+* Merge branch 'feature/ZENKO-1240-ingestionMgmtProcessor' into q/8.1
+* Merge branch 'feature/ZENKO-1347-use-backbeatclient-for-raftlog' into q/8.1
+* ft: ZENKO-1240 ingestion init management populator
+* ft: ZENKO-1240 method to update ingestion readers
+* ZENKO-1347: B. add getRaftLog to iProducer
+* ft: ZENKO-1240 ingestion init management processor
+* Merge branch 'improvement/ZENKO-1302-addRemoveIngestionReaders' into q/8.1
+* ft: ZENKO-1302 allow adding/removing IngestionReaders
+* ft: ZENKO-1302 separate crr and ingestion logs
+* ZENKO-557 GC cloud locations
+* Merge branch 'w/8.0/bugfix/ZENKO-860-backoff-block' into tmp/octopus/w/8.1/bugfix/ZENKO-860-backoff-block
+* Merge remote-tracking branch 'origin/bugfix/ZENKO-860-backoff-block' into w/8.0/bugfix/ZENKO-860-backoff-block
+* ft: ZENKO-860 improve replication task pool efficiency
+* bf: ZENKO-860 replace replication batching by continuous task flow
+* rf: ZENKO-1302 update logger in IngestionReader
+* rf: ZENKO-1302 cleanup IngestionPopulator
+* ZENKO-1347: A. update BackbeatClient to support GetRaftLog
+* Merge remote-tracking branch 'origin/bugfix/ZENKO-1355-updateCloudserverVersion' into w/8.1/bugfix/ZENKO-1355-updateCloudserverVersion
+* bf: ZENKO-1355 ci fix, cloudserver version update
+* bf: ZENKO-1240 mongo filter field for ingestion
+* Merge branch 'feature/ZENKO-1240-ingestionConfigs' into q/8.1
+* ft: ZENKO-1240 save location details to config
+* ft: ZENKO-1240 ingestion bucket mongo search
+* Merge branch 'bugfix/ZENKO-1338-flakyMetricTests' into tmp/octopus/w/8.1/bugfix/ZENKO-1338-flakyMetricTests
+* bf: ZENKO-1338 fix flaky metrics tests
+* bf: do not filter sites by service for api routes
+* ft: ZENKO-1282 add ingestion schedule resume route
+* Merge remote-tracking branch 'origin/bugfix/ZENKO-1175-oplogSkipFix' into w/8.1/bugfix/ZENKO-1175-oplogSkipFix
+* Merge remote-tracking branch 'origin/bugfix/ZENKO-1306-eveTestFail' into w/8.1/bugfix/ZENKO-1306-eveTestFail
+* Merge branch 'w/8.0/bugfix/S3C-1785-eveTestFail' into tmp/octopus/w/8.1/bugfix/S3C-1785-eveTestFail
+* Merge remote-tracking branch 'origin/w/8.0/feature/S3C-1640-functional-tests' into w/8.1/feature/S3C-1640-functional-tests
+* improvement: ZENKO-1132 healthcheck Arsenal errors
+* ft: ZENKO-1282 add ingestion pause/resume routes
+* rf: rename zk state path var name,add test timeout
+* docs: ZENKO-1282 update backbeat api docs
+* Merge remote-tracking branch 'origin/bugfix/ZENKO-1086-noScheduleResumeOnActiveSites' into w/8.1/bugfix/ZENKO-1086-noScheduleResumeOnActiveSites
+* Merge branches 'w/8.1/bugfix/S3C-1749/include-role-in-post-request-response' and 'q/485/8.0/bugfix/S3C-1749/include-role-in-post-request-response' into tmp/octopus/q/8.1
+* Merge branch 'w/8.0/bugfix/S3C-1749/include-role-in-post-request-response' into tmp/octopus/w/8.1/bugfix/S3C-1749/include-role-in-post-request-response
+* Merge branch 'w/8.0/bugfix/S3C-1640-get-correct-member' into tmp/octopus/w/8.1/bugfix/S3C-1640-get-correct-member
+* Merge branch 'w/8.0/feature/S3C-1640-CRRRetryBackport' into tmp/octopus/w/8.1/feature/S3C-1640-CRRRetryBackport
+* Merge branch 'w/8.0/feature/S3C-1675-backbeatHttpsToBucketd' into tmp/octopus/w/8.1/feature/S3C-1675-backbeatHttpsToBucketd
+* Merge branches 'w/8.1/feature/S3C-1643-backportNodeRdKafka' and 'q/406/8.0/feature/S3C-1643-backportNodeRdKafka' into tmp/octopus/q/8.1
+* Merge branch 'improvement/ZENKO-1217-tuneable-backoff-clouds' into tmp/octopus/w/8.1/improvement/ZENKO-1217-tuneable-backoff-clouds
+* Merge branch 'improvement/versionupdate' into q/8.1
+* Merge branch 'w/8.0/feature/S3C-1643-backportNodeRdKafka' into tmp/octopus/w/8.1/feature/S3C-1643-backportNodeRdKafka
+* Merge branch 'bugfix/ZENKO-697-invalid-non-version-CRR' into q/8.1
+* Merge branches 'w/8.1/bugfix/topicParamsFieldKafkaConsumer' and 'q/446/8.0/bugfix/topicParamsFieldKafkaConsumer' into tmp/octopus/q/8.1
+* Merge branch 'bugfix/topicParamsFieldKafkaConsumer' into tmp/octopus/w/8.1/bugfix/topicParamsFieldKafkaConsumer
+* bugfix: ZENKO-697 Conditional status update NFS
+* Merge branches 'w/8.1/feature/S3C-1376-httpsForCRR' and 'q/455/8.0/feature/S3C-1376-httpsForCRR' into tmp/octopus/q/8.1
+* Merge branch 'w/8.0/feature/S3C-1376-httpsForCRR' into tmp/octopus/w/8.1/feature/S3C-1376-httpsForCRR
+* Merge branch 'w/8.0/bugfix/S3C-1711-removeVaultAdminCredsFromLog' into tmp/octopus/w/8.1/bugfix/S3C-1711-removeVaultAdminCredsFromLog
+* improvement: package-lock.json updated
+* improvement: update version and dependencies
+* bugfix: ZENKO-697 Check MD5 content for NFS CRR
