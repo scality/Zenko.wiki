@@ -625,7 +625,8 @@ kubectl -n ringx-auth exec -i keycloak-0 -- /opt/jboss/keycloak/bin/kcadm.sh set
 + Add the following hosts to browser user's machine's `/etc/hosts` to resolve to metalk8s node's ip:
   - management.zenko.local
   - keycloak.zenok.local
-  - ui.zenko.loca
+  - ui.zenko.local
+  - s3.zenko.local
 
 If the machine has port 80 open, the zenko-ui can be now be accessed through `http://ui.zenko.local`.
 
