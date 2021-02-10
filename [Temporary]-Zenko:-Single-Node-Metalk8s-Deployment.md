@@ -566,7 +566,7 @@ spec:
     workloadPlaneClass: 'nginx'
     controlPlaneClass: 'nginx'
     annotations:
-      nginx.ingress.kubernetes.io/proxy-body-size: 100m
+      nginx.ingress.kubernetes.io/proxy-body-size: 0m
 EOF
 
 kubectl wait --for condition=Available --timeout 10m -n zenko zenko/zenko-instance
@@ -635,7 +635,7 @@ The UI is limited to only creating accounts and locations.
 
 ### CLI Commands
 
-**Requirements**: jq, curl
+**Requirements**: jq, curl  
 ***Context***: from browser user's machine
 
 #### Retrieve ACCESS_TOKEN, TOKEN, and INSTANCE_ID
