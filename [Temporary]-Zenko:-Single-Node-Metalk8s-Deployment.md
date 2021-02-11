@@ -732,7 +732,7 @@ curl -s -k -X POST \
 ```
 ## Zenko Upgrade 
 
-### Download the next solution iso
+### Download the new solution iso
 
 ```sh
 curl -u '$CREDS' https://eve.devsca.com/github/scality/zenko/artifacts/builds/github:scality:zenko:staging-2.0.0.r210210230152.7c4bbdc.pre-merge.00015938/zenko-2.0.0-alpha.3.iso -o zenko-2.0.0-alpha.3.3.iso
