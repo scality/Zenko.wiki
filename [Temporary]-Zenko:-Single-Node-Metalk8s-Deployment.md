@@ -730,3 +730,30 @@ curl -s -k -X POST \
     "http://management.zenko.local/api/v1/config/${INSTANCE_ID}/user/${ZENKO_ACCOUNT}/key" | \
     jq '.'
 ```
+## Zenko Upgrade 
+
+### Download the next solution iso
+
+```sh
+curl -u '$CREDS' https://eve.devsca.com/github/scality/zenko/artifacts/builds/github:scality:zenko:staging-2.0.0.r210210230152.7c4bbdc.pre-merge.00015938/zenko-2.0.0-alpha.3.iso -o zenko-2.0.0-alpha.3.3.iso
+```
+
+### Import the new solution
+
+```sh
+/srv/scality/metalk8s-2.6.0/solutions.sh import --archive /home/centos/zenko-2.0.0-alpha.3.3.iso
+```
+
+### Activate the new solution 
+
+```sh
+/srv/scality/metalk8s-2.6.0/solutions.sh activate --name zenko --version 2.0.0-alpha.3
+```
+
+### Add the new solution in the namespace
+```sh
+/srv/scality/metalk8s-2.6.0/solutions.sh add-solution --name zenko --solution zenko --version 2.0.0-alpha.3
+```
+
+note: --name is the name of the Kubernetes namespace
+
