@@ -29,17 +29,17 @@ curl -u "$CREDS" https://eve.devsca.com/github/scality/zenko/artifacts/builds/gi
 ### Paritioning Disk
 
 #### Sizing
-| Partition # | Size   | Service       |
-|-------------|--------|---------------|
-| 1           | 300GiB | Mongo         |
-| 2           | 100GiB | Kafka         |
-| 3           | 100GiB | S3Data        |
-| 4           | 10GiB  | Redis         |
-| 5           | 10GiB  | Zookeeper     |
-| 6           | 10GiB  | Keycloak      |
-| 7           | 10GiB  | Prometheus    |
-| 8           | 10GiB  | Alert-Manager |
-| 9           | 10GiB  | Loki          |
+| Partition # | Size   | Service       | Zenko sizing |
+|-------------|--------|---------------|--------------|
+| 1           | 300GiB | Mongo         | yes          |
+| 2           | 100GiB | Kafka         | yes          |
+| 3           | 100GiB | S3Data        | yes          |
+| 4           | 10GiB  | Redis         | yes          |
+| 5           | 10GiB  | Zookeeper     | yes          |
+| 6           | 10GiB  | Keycloak      |              |
+| 7           | 10GiB  | Prometheus    |              |
+| 8           | 10GiB  | Alert-Manager |              |
+| 9           | 10GiB  | Loki          |              |
 
 ```sh
 DISK_NAME=/dev/vdb
