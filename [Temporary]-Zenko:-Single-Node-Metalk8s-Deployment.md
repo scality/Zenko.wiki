@@ -2,6 +2,11 @@
 
 ## Preparing Machine
 
+```sh
+yum-config-manager --enable base extras updates
+yum install yum-plugin-versionlock -y
+```
+
 ### Download ISOs
 
 ```sh
