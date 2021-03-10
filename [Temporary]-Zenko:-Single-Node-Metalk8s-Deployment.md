@@ -12,18 +12,25 @@ yum install yum-plugin-versionlock -y
 ```sh
 CREDS='username:password'
 ISO_PATH=$HOME
+BASE_URL_ISO=https://packages.scality.com/RINGX/0.3
 
-METALK8S_ISO=$ISO_PATH/metalk8s-2.6.0.iso
-KEYCLOAK_ISO=$ISO_PATH/keycloak-0.1.0-dev.iso
-CERT_MANAGER_ISO=$ISO_PATH/cert-manager-0.1.0-dev.iso
-ZENKO_BASE_ISO=$ISO_PATH/zenko-base-2.0.0-alpha.3.iso
-ZENKO_ISO=$ISO_PATH/zenko-2.0.0-alpha.3.iso
+METALK8S_VERSION=2.7.1
+ZENKO_VERSION=2.0.0-alpha.3
+XCORE_VERSION=0.2.3
+KEYCLOAK_VERSION=0.1.0-dev
+CERT_MANAGER_VERSION=0.1.0-dev
 
-curl -u "$CREDS" https://eve.devsca.com/github/scality/metalk8s/artifacts/builds/github%3Ascality%3Ametalk8s%3Apromoted-2.6.0/metalk8s.iso -o $METALK8S_ISO
-curl -u "$CREDS" https://eve.devsca.com/github/scality/ringx/artifacts/builds/github%3Ascality%3Aringx%3Astaging-0.0.0.r210125225442.e8b0fd2.pre-merge.00000267/solutions/iam/keycloak/keycloak-0.1.0-dev.iso -o $KEYCLOAK_ISO
-curl -u "$CREDS" https://eve.devsca.com/github/scality/ringx/artifacts/builds/github%3Ascality%3Aringx%3Astaging-0.0.0.r210125225442.e8b0fd2.pre-merge.00000267/solutions/cert-manager/cert-manager-0.1.0-dev.iso -o $CERT_MANAGER_ISO
-curl -u "$CREDS" https://eve.devsca.com/github/scality/zenko/artifacts/builds/github:scality:zenko:staging-2.0.0.r210209010714.01109f3.pre-merge.00015923/zenko-base-2.0.0-alpha.3.iso -o $ZENKO_BASE_ISO
-curl -u "$CREDS" https://eve.devsca.com/github/scality/zenko/artifacts/builds/github:scality:zenko:staging-2.0.0.r210209010714.01109f3.pre-merge.00015923/zenko-2.0.0-alpha.3.iso -o $ZENKO_ISO
+METALK8S_ISO=$ISO_PATH/metalk8s-$METALK8S_VERSION.iso
+KEYCLOAK_ISO=$ISO_PATH/keycloak-$KEYCLOAK_VERSION.iso
+CERT_MANAGER_ISO=$ISO_PATH/cert-manager-$CERT_MANAGER_VERSION.iso
+ZENKO_BASE_ISO=$ISO_PATH/zenko-base-$ZENKO_VERSION.iso
+ZENKO_ISO=$ISO_PATH/zenko-$ZENKO_VERSION.iso
+
+curl -u "$CREDS" "$BASE_URL_ISO/metalk8s.iso" -o $METALK8S_ISO
+curl -u "$CREDS" "$BASE_URL_ISO/keycloak-$KEYCLOAK_VERSION.iso" -o $KEYCLOAK_ISO
+curl -u "$CREDS" "$BASE_URL_ISO/cert-manager-$CERT_MANAGER_VERSION.iso" -o $CERT_MANAGER_ISO
+curl -u "$CREDS" "$BASE_URL_ISO/zenko-base.iso" -o $ZENKO_BASE_ISO
+curl -u "$CREDS" "$BASE_URL_ISO/zenko.iso" -o $ZENKO_ISO
 ```
 
 ### Paritioning Disk
