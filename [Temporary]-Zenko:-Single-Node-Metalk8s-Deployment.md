@@ -162,7 +162,7 @@ spec:
   template:
     metadata:
       labels:
-        app.ubernetes.io/name: 'prometheus-operator-alertmanager'
+        app.kubernetes.io/name: 'prometheus-operator-alertmanager'
 ---
 apiVersion: storage.metalk8s.scality.com/v1alpha1
 kind: Volume
