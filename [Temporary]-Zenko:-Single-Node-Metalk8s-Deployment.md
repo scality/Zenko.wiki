@@ -67,7 +67,7 @@ parted -a none ${DISK_NAME} --script \
 
 ### Make Metalk8s Mount Path
 ```sh
-MOUNT_PATH=/srv/scality/metalk8s-2.6.0
+MOUNT_PATH=/srv/scality/metalk8s-2.7.1
 mkdir -p $MOUNT_PATH
 mkdir -p /etc/metalk8s
 ```
@@ -162,7 +162,7 @@ spec:
   template:
     metadata:
       labels:
-        app.kubernetes.io/name: 'prometheus-operator-alertmanager'
+        app.ubernetes.io/name: 'prometheus-operator-alertmanager'
 ---
 apiVersion: storage.metalk8s.scality.com/v1alpha1
 kind: Volume
@@ -188,7 +188,7 @@ kubectl wait --for condition=Ready=True --timeout 5s volume bootstrap-loki boots
 ### Install Solution
 
 ```sh
-/srv/scality/metalk8s-2.6.0/solutions.sh import --archive $CERT_MANAGER_ISO
+/srv/scality/metalk8s-2.7.1/solutions.sh import --archive $CERT_MANAGER_ISO
 kubectl apply -f /srv/scality/cert-manager-0.1.0-dev/cert-manager.yaml
 ```
 
@@ -197,7 +197,7 @@ kubectl apply -f /srv/scality/cert-manager-0.1.0-dev/cert-manager.yaml
 ### Install Solution
 
 ```sh
-/srv/scality/metalk8s-2.6.0/solutions.sh import --archive $KEYCLOAK_ISO
+/srv/scality/metalk8s-2.7.1/solutions.sh import --archive $KEYCLOAK_ISO
 kubectl apply -f /srv/scality/keycloak-0.1.0-dev/keycloak-single-node.yaml
 ```
 
@@ -314,13 +314,13 @@ kubectl -n ringx-auth exec keycloak-0 -- curl http://keycloak.zenko.local
 
 ### Create Zenko Namespace
 ```sh
-/srv/scality/metalk8s-2.6.0/solutions.sh create-env --name zenko
+/srv/scality/metalk8s-2.7.1/solutions.sh create-env --name zenko
 ```
 
 ### Install Zenko Base Solution
 
 ```sh
-/srv/scality/metalk8s-2.6.0/solutions.sh import --archive $ZENKO_BASE_ISO
+/srv/scality/metalk8s-2.7.1/solutions.sh import --archive $ZENKO_BASE_ISO
 sed "s/SOLUTION_ENV/zenko/g" /srv/scality/zenko-base-2.0.0-alpha.3/operator.yaml | kubectl apply -f -
 kubectl -n zenko rollout status --timeout 10m deploy kubedb-operator
 sed "s/SOLUTION_ENV/zenko/g" /srv/scality/zenko-base-2.0.0-alpha.3/operator.yaml | kubectl apply -f -
@@ -329,9 +329,9 @@ sed "s/SOLUTION_ENV/zenko/g" /srv/scality/zenko-base-2.0.0-alpha.3/operator.yaml
 ### Install Zenko-Operator Solution
 
 ```sh
-/srv/scality/metalk8s-2.6.0/solutions.sh import --archive $ZENKO_ISO
-/srv/scality/metalk8s-2.6.0/solutions.sh activate --name zenko --version 2.0.0-alpha.3
-/srv/scality/metalk8s-2.6.0/solutions.sh add-solution --name zenko --solution zenko --version 2.0.0-alpha.3
+/srv/scality/metalk8s-2.7.1/solutions.sh import --archive $ZENKO_ISO
+/srv/scality/metalk8s-2.7.1/solutions.sh activate --name zenko --version 2.0.0-alpha.3
+/srv/scality/metalk8s-2.7.1/solutions.sh add-solution --name zenko --solution zenko --version 2.0.0-alpha.3
 kubectl -n zenko rollout status --timeout 10m deploy zenko-operator
 ```
 
@@ -765,19 +765,18 @@ curl -u '$CREDS' https://eve.devsca.com/github/scality/zenko/artifacts/builds/gi
 ### Import the new solution
 
 ```sh
-/srv/scality/metalk8s-2.6.0/solutions.sh import --archive /home/centos/zenko-2.0.0-alpha.3.3.iso
+/srv/scality/metalk8s-2.7.1/solutions.sh import --archive /home/centos/zenko-2.0.0-alpha.3.3.iso
 ```
 
 ### Activate the new solution 
 
 ```sh
-/srv/scality/metalk8s-2.6.0/solutions.sh activate --name zenko --version 2.0.0-alpha.3
+/srv/scality/metalk8s-2.7.1/solutions.sh activate --name zenko --version 2.0.0-alpha.3
 ```
 
 ### Add the new solution in the namespace
 ```sh
-/srv/scality/metalk8s-2.6.0/solutions.sh add-solution --name zenko --solution zenko --version 2.0.0-alpha.3
+/srv/scality/metalk8s-2.7.1/solutions.sh add-solution --name zenko --solution zenko --version 2.0.0-alpha.3
 ```
 
 note: --name is the name of the Kubernetes namespace
-
