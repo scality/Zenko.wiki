@@ -248,11 +248,28 @@ spec:
         path: /
 EOF
 ```
+#### DNS configuration
+##### POC Environement
+```sh
+NODE_IP="put-your-IP"
+echo "$NODE_IP keycloak.zenko.local iam.zenko.local sts.zenko.local management.zenko.local ui.zenko.local s3.zenko.local" >>/etc/hosts
+```
 
-#### Patch CoreDNS Config
+##### Production environment
+The customer DNS should resolve the following FQDN:
+- keycloak.zenko.local 
+- iam.zenko.local 
+- sts.zenko.local 
+- management.zenko.local 
+- ui.zenko.local 
+- s3.zenko.local
+
+#### Patch CoreDNS Config (Deprecated)
 ```sh
 kubectl edit -n kube-system configmap coredns
 ```
+
+
 
 ##### Add custom dns entries to be able to resolve ingress hosts internally
 
