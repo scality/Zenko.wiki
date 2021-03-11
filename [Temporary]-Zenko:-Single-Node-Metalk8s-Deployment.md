@@ -251,12 +251,12 @@ EOF
 #### DNS configuration
 ##### POC Environement
 ```sh
-NODE_IP="put-your-IP"
+NODE_IP="put-the-node-ip"
 echo "$NODE_IP keycloak.zenko.local iam.zenko.local sts.zenko.local management.zenko.local ui.zenko.local s3.zenko.local" >>/etc/hosts
 ```
 
 ##### Production environment
-The customer DNS should resolve the following FQDN:
+The customer DNS must resolve the following FQDN:
 - keycloak.zenko.local 
 - iam.zenko.local 
 - sts.zenko.local 
@@ -268,8 +268,6 @@ The customer DNS should resolve the following FQDN:
 ```sh
 kubectl edit -n kube-system configmap coredns
 ```
-
-
 
 ##### Add custom dns entries to be able to resolve ingress hosts internally
 
@@ -330,8 +328,8 @@ sed "s/SOLUTION_ENV/zenko/g" /srv/scality/zenko-base-2.0.0-alpha.3/operator.yaml
 
 ```sh
 /srv/scality/metalk8s-$METALK8S_VERSION/solutions.sh import --archive $ZENKO_ISO
-/srv/scality/metalk8s-$METALK8S_VERSION/solutions.sh activate --name zenko --version 2.0.0-alpha.3
-/srv/scality/metalk8s-$METALK8S_VERSION/solutions.sh add-solution --name zenko --solution zenko --version 2.0.0-alpha.3
+/srv/scality/metalk8s-$METALK8S_VERSION/solutions.sh activate --name zenko --version $ZENKO_VERSION
+/srv/scality/metalk8s-$METALK8S_VERSION/solutions.sh add-solution --name zenko --solution zenko --version $ZENKO_VERSION
 kubectl -n zenko rollout status --timeout 10m deploy zenko-operator
 ```
 
@@ -412,7 +410,7 @@ EOF
 ### Create ZenkoVersion
 
 ```sh
-kubectl apply --namespace zenko -f /srv/scality/zenko-2.0.0-alpha.3/zenkoversion.yaml
+kubectl apply --namespace zenko -f /srv/scality/zenko-$ZENKO_VERSION/zenkoversion.yaml
 ```
 
 ### Create StorageClasses
@@ -759,7 +757,7 @@ curl -s -k -X POST \
 ### Download the new solution iso
 
 ```sh
-curl -u '$CREDS' https://eve.devsca.com/github/scality/zenko/artifacts/builds/github:scality:zenko:staging-2.0.0.r210210230152.7c4bbdc.pre-merge.00015938/zenko-2.0.0-alpha.3.iso -o zenko-2.0.0-alpha.3.3.iso
+curl -u '$CREDS' https://eve.devsca.com/github/scality/zenko/artifacts/builds/github:scality:zenko:staging-2.0.0.r210210230152.7c4bbdc.pre-merge.00015938/zenko-$ZENKO_VERSION.iso -o zenko-2.0.0-alpha.3.3.iso
 ```
 
 ### Import the new solution
