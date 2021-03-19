@@ -1,5 +1,8 @@
 # Deployment Instructions
 
+## Known issues
+Instances with `.` in their names cannot deploy Xcore - [HD-1173](https://scality.atlassian.net/browse/HD-1173)
+
 ## Preparing Machine
 
 ```sh
