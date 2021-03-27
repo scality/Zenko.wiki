@@ -577,6 +577,9 @@ spec:
       hostname: iam.zenko.local
     stsIngress:
       hostname: sts.zenko.local
+    replicas: 10
+  cloudserver:
+    replicas: 10
   management:
     provider: InCluster
     ui:
